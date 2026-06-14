@@ -1,6 +1,3 @@
-# Generated workbook artifact — rebuild with: python3 build_workbook.py
-SME_Financial_Management_Tool.xlsx
-
 # Python
 __pycache__/
 *.pyc

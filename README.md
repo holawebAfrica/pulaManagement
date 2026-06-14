@@ -18,13 +18,15 @@ loss, balance sheet, budgets, break-even, loan calculations and a KPI dashboard
 
 | File | Description |
 |------|-------------|
+| `SME_Financial_Management_Tool.xlsx` | The ready-to-open workbook. Download and open it in Excel or upload to Google Sheets — no setup required. |
 | `build_workbook.py` | The generator script. Run it to (re)build `SME_Financial_Management_Tool.xlsx`. Edit it to change categories, labels, currency defaults, modules, etc. |
 | `docs/Facilitator-Guide.md` | How each tab maps to a course module, talking points, and how to adapt the tool. |
 
-> The workbook itself (`SME_Financial_Management_Tool.xlsx`) is a generated
-> artifact and is **not stored in git** — run the script below to produce it
-> (it builds identically every time). The ready-to-use file was also shared
-> directly with the client.
+> The ready-to-open workbook (`SME_Financial_Management_Tool.xlsx`) is committed
+> in this repo so non-technical facilitators can download and open it directly,
+> without running Python. It is a generated artifact — running the script below
+> rebuilds it identically every time, so regenerate and re-commit it after any
+> change to `build_workbook.py`.
 
 ## The 13 tabs
 
